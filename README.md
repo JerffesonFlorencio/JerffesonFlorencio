@@ -26,7 +26,7 @@
 - 💡 +10 anos de experiência em **gestão de processos** e **liderança de equipes** no setor industrial
 - 🔄 Em 2024 iniciei minha **transição de carreira** para tecnologia
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas** (Estácio) — conclusão prevista em 2026
-- 💼 Atualmente **estagiário de projetos** na MD Digital Law
+- 💼 Atualmente **Desenvolvedor Full Stack** na MF Digital Law e Meireles e Freitas Advogados
 - 🐍 Foco em **Python (FastAPI)**, **React/TypeScript**, **automação com n8n e Selenium (RPA)** e **bancos de dados**
 
 > Traduzo anos de experiência em processos industriais em soluções de software que automatizam, integram e escalam operações.
